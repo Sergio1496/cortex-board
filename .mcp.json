@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "code-review-graph": {
+      "args": [
+        "code-review-graph",
+        "serve"
+      ],
+      "command": "uvx",
+      "type": "stdio"
+    },
+    "context7": {
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@upstash/context7-mcp@latest"
+      ],
+      "command": "cmd"
+    }
+  }
+}
